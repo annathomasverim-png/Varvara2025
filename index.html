@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна • 48 лет • С любовью к жизни</title>
+    <style>
+        :root {
+            --main: #d81b60;
+            --dark: #880e4f;
+            --light: #f8bbd0;
+            --bg: #fff8f9;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(216, 27, 96, 0.8), rgba(136, 14, 79, 0.9)),
+                        url('https://images.unsplash.com/photo-1583512603806-077998240c7a?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        
+        .hero h1 {
+            font-size: 4.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: white;
+            color: var(--dark);
+            padding: 14px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        section {
+            padding: 100px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        h2 {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 60px;
+            color: var(--dark);
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            width: 100px;
+            height: 4px;
+            background: var(--main);
+            display: block;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+        
+        .about {
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            text-align: center;
+            font-size: 1.3rem;
+        }
+        
+        .hobbies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .hobby-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: all 0.4s;
+        }
+        
+        .hobby-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 60px rgba(216, 27, 96, 0.2);
+        }
+        
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            font-size: 1.2rem;
+        }
+        
+        .scroll-down {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 2rem;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3.5rem; }
+            .hero p { font-size: 1.4rem; }
+            section { padding: 80px 20px; }
+            .about { padding: 40px 20px; }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="hero">
+            <h1>Привет, я Анна</h1>
+            <p>Мне 48, и я живу ярко и с удовольствием</p>
+            <a href="#about" class="btn">Узнать обо мне</a>
+        </div>
+        <div class="scroll-down">↓</div>
+    </header>
+
+    <section id="about" class="about">
+        <h2>Обо мне</h2>
+        <p>
+            Меня зовут Анна, мне 48 лет. Я работаю в Консорциуме НСОС — занимаюсь важным и нужным делом, 
+            помогаю людям и организациям становиться лучше.<br><br>
+            
+            Но работа — это только часть моей жизни. Я обожаю животных (особенно своих двух котов и собаку), 
+            люблю вязать тёплые вещи своими руками, читать хорошие книги по вечерам, копаться в огороде 
+            и собирать урожай, который потом с радостью готовлю.<br><br>
+            
+            А ещё фитнес — это моя большая страсть! Я регулярно хожу в зал, занимаюсь йогой, бегаю по утрам. 
+            Для меня важно быть в тонусе, чувствовать силу и энергию в любом возрасте.
+        </p>
+    </section>
+
+    <section class="hobbies">
+        <h2>Чем я живу и дышу</h2>
+        
+        <div class="hobby-card">
+            <div class="icon">🐾</div>
+            <h3>Люблю животных</h3>
+            <p>Дома живут два кота и золотистый ретривер. Они — моя отдушина и ежедневная радость.</p>
+        </div>
+        
+        <div class="hobby-card">
+            <div class="icon">🧶</div>
+            <h3>Вяжу с душой</h3>
+            <p>Спицы и крючок в руках — это моя медитация. Шарфы, свитера, пледы — всё с любовью.</p>
+        </div>
+        
+        <div class="hobby-card">
+            <div class="icon">📚</div>
+            <h3>Читаю запоем</h3>
+            <p>Детективы, психология, классика — всегда есть книга на тумбочке.</p>
+        </div>
+        
+        <div class="hobby-card">
+            <div class="icon">🌻</div>
+            <h3>Огород — моя терапия</h3>
+            <p>Помидоры, огурцы, цветы — всё своё, всё с грядки.</p>
+        </div>
+        
+        <div class="hobby-card">
+            <div class="icon">🏋️‍♀️</div>
+            <h3>Фитнес — это жизнь!</h3>
+            <p>Силовые тренировки, йога, пробежки. В 48 я в лучшей форме, чем в 30!</p>
+        </div>
+        
+        <div class="hobby-card">
+            <div class="icon">💼</div>
+            <h3>Работа в НСОС</h3>
+            <p>Горжусь своей работой в Консорциуме — помогаю делать мир немного лучше.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>С любовью к жизни и к себе ♥<br>Анна, 48 лет, и это только начало!</p>
+    </footer>
+
+    <script>
+        // Плавный скролл при клике на кнопку
+        document.querySelector('.btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('#about').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
